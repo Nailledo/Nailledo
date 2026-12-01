@@ -5,7 +5,7 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/sombre/typing.svg">
-  <img src="./assets/clair/typing.svg" alt="Étudiant en BUT Informatique, alternance chez IES Ingénierie en 2026/2027" width="100%">
+  <img src="./assets/clair/typing.svg" alt="Étudiant en BUT Informatique, Alternant à IES Ingénierie - 2026/2027" width="100%">
 </picture>
 
 <br>
